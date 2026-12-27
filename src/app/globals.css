@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, system-ui, -apple-system, sans-serif;
+  background: #ffffff;
+  color: #1f2d4a;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  text-decoration: none;
+}
+
+.prose-page h2 {
+  margin: 2rem 0 0.5rem;
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: #1f2d4a;
+}
+
+.prose-page p,
+.prose-page li {
+  line-height: 1.75;
+  color: #475569;
+  font-size: 15.5px;
+}
+
+.prose-page p {
+  margin: 0.75rem 0;
+}
+
+.prose-page ul {
+  margin: 0.75rem 0;
+  padding-left: 1.25rem;
+  list-style: disc;
+}
+
+.prose-page a {
+  color: #139b45;
+  text-decoration: underline;
+}
