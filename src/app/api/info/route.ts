@@ -29,6 +29,7 @@ export async function POST(req: NextRequest) {
     const usage = await getMp4Usage(id.uid, id.ipHash);
     return json({ ok: true, url: check.url, info, usage }, id);
   } catch (e) {
+    console.error("Error al analizar el enlace:", e);
     if (e instanceof ConvertError) return json({ ok: false, error: e.message }, id, { status: 422 });
     return json(
       { ok: false, error: "No hemos podido analizar este enlace en este momento. Inténtalo de nuevo." },
